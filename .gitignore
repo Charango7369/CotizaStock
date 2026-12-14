@@ -1,0 +1,78 @@
+# =============================================================================
+# SEGURIDAD: SECRETOS, LLAVES Y VARIABLES DE ENTORNO (NUNCA VERSIONAR)
+# =============================================================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*credentials*.json
+*service-account*.json
+secrets/
+
+# =============================================================================
+# BASES DE DATOS, VOLCADOS SQL Y DATOS DE CLIENTES
+# =============================================================================
+*.sql
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+backups/
+backups_*/
+**/backups_*/
+*.xlsx
+*.xls
+*.csv
+
+# =============================================================================
+# ENTORNOS VIRTUALES Y CACHÉS PYTHON
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# =============================================================================
+# DEPENDENCIAS Y ARTEFACTOS FRONTEND / CLOUDFLARE
+# =============================================================================
+node_modules/
+dist/
+dist-ssr/
+.wrangler/
+.vercel/
+.netlify/
+
+# =============================================================================
+# LOGS, SISTEMA OPERATIVO E IDEs
+# =============================================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

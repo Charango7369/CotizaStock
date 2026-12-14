@@ -1,0 +1,42 @@
+services:
+  cotizastock_app:
+    build: .
+    container_name: cotizastock_app
+    command: uvicorn app.main:application --host 0.0.0.0 --port 8000 --reload
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    ports:
+      - "8001:8000"
+    depends_on:
+      cotizastock_db:
+        condition: service_healthy
+    networks:
+      - cotizastock_net
+
+  cotizastock_db:
+    image: postgres:15
+    container_name: cotizastock_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: changeme_local
+      POSTGRES_DB: cotizastock_db
+    ports:
+      - "5437:5432"
+    volumes:
+      - cotizastock_db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d cotizastock_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - cotizastock_net
+
+networks:
+  cotizastock_net:
+    driver: bridge
+
+volumes:
+  cotizastock_db_data:

@@ -1,0 +1,21 @@
+# Evitar que secretos, entornos locales o pruebas entren a la imagen Docker
+.git
+.gitignore
+.env
+.env.*
+.venv
+venv
+env
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+tests/
+docs/
+tools/
+*.sql
+*.dump
+*.db
+*.sqlite*
+*.md
+docker-compose.yml

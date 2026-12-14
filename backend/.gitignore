@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Scripts locales sensibles con prefijo privado
+scripts/*.local.py
+
+# Backups, archivos temporales y desarrollo
+*.bak
+CACHEDIR.TAG
+v/
+README.md
+migrate.sh
+
+gettoken*.sh
+
+# Backups de base de datos - nunca versionar
+*.sql
+backup_*.sql
+backups_railway/
+*.dump
+
+# Scripts de investigación/debug de esta sesión
+forensic_*.txt
+forensic_*.sql
+columnas.txt
+tablas.txt
+tablas_local.txt
+tablas_railway.txt
+crear_tablas.py
+infiltracion.py
+reset_admin.py
+separar_identidades.py
+seed_*.py
+test_dto.py
+
